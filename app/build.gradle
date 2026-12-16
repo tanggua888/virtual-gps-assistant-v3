@@ -1,0 +1,15 @@
+plugins {
+    id 'com.android.application'
+}
+android {
+    namespace 'com.example.virtualgps'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'com.example.virtualgps'
+        minSdk 26
+        targetSdk 28
+        versionCode 3
+        versionName '3.0'
+    }
+}
